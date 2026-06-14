@@ -1,0 +1,6 @@
+{
+  "name": "Variational Method Simulator",
+  "description": "A high-fidelity mobile viewer and interactive simulation tool for exploring the Quantum Variational Method in 무한 퍼텐셜 우물 (Infinite Potential Well).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
